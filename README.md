@@ -15,7 +15,7 @@ Countries are flagged `region: false`; regions, income groups and the historical
 
 ## Method and caveats
 
-Since its 2025 edition the Energy Institute measures total energy supply, counting electricity from nuclear, hydro, wind and solar at its output; earlier editions, and many older charts, used the "substitution method", which counts that electricity as the fossil fuel needed to generate it and gives non-fossil sources shares two to three times larger. Shares here are not comparable with those older figures, nor with shares of electricity generation. The Energy Institute covers about 80 countries individually and groups the rest; only country-years with its breakdown by fuel are included. Traditional biomass such as wood and dung is not included, which understates energy use in many poorer countries.
+Since its 2025 edition the Energy Institute measures total energy supply, counting electricity from nuclear, hydro, wind and solar at its output; earlier editions, and many older charts, used the "substitution method", which counts that electricity as the fossil fuel needed to generate it and so gives non-fossil sources larger shares (wind and solar more than twice as large). Shares here are not comparable with those older figures, nor with shares of electricity generation. The Energy Institute covers about 80 countries individually and groups the rest; only country-years with its breakdown by fuel are included. Traditional biomass such as wood and dung is not included, which understates energy use in many poorer countries.
 
 ## Source and licence
 
