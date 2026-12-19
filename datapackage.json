@@ -1,7 +1,7 @@
 {
   "name": "energy-mix",
   "title": "World Energy Mix by Country since 1965",
-  "description": "Fossil fuels still supplied 81% of the world's primary energy in 2024, down only from 94% in 1965, while the amount of energy used quadrupled; wind and solar together supplied about 6%. Primary energy by fuel (coal, oil, gas, nuclear, hydro, wind, solar, biofuels and other renewables), in terawatt hours and as shares, for about 80 countries and the world since 1965, from the Energy Institute's Statistical Review of World Energy via Our World in Data.",
+  "description": "Fossil fuels still supplied 86% of the world's energy in 2025, down only from 97% in 1965, while the world used four times as much energy; wind and solar together supplied about 3%. Total energy supply by fuel (coal, oil, gas, nuclear, hydro, wind, solar, biofuels and other renewables), in terawatt hours and as shares, for about 80 countries and the world since 1965, from the Energy Institute's Statistical Review of World Energy via Our World in Data.",
   "status": "monitored",
   "version": "2026.12.0",
   "keywords": [
@@ -19,17 +19,17 @@
   "licenses": [
     {
       "name": "other-at",
-      "title": "Our World in Data's dataset is CC BY 4.0; the series come from the Energy Institute's Statistical Review of World Energy, which OWID redistributes with attribution. Credit: Energy Institute, Statistical Review of World Energy (2025); Our World in Data.",
-      "path": "https://github.com/owid/energy-data#license"
+      "title": "Our World in Data's work is CC BY 4.0; the series come from the Energy Institute's Statistical Review of World Energy, published by OWID with credit to the Energy Institute; OWID notes that third-party data keep their own terms, which the Energy Institute does not state in machine-readable form. Credit: Energy Institute, Statistical Review of World Energy (2026); Our World in Data.",
+      "path": "https://catalog.ourworldindata.org/energy/owid_energy/readme.md"
     }
   ],
   "sources": [
     {
-      "title": "Our World in Data, energy dataset (CSV)",
-      "path": "https://github.com/owid/energy-data"
+      "title": "Our World in Data, energy dataset (CSV, catalog release)",
+      "path": "https://catalog.ourworldindata.org/energy/owid_energy/owid_energy.csv"
     },
     {
-      "title": "Energy Institute, Statistical Review of World Energy (2025)",
+      "title": "Energy Institute, Statistical Review of World Energy (2026)",
       "path": "https://www.energyinst.org/statistical-review/"
     }
   ],
@@ -45,7 +45,7 @@
             "country",
             "year"
           ],
-          "minRows": 6000
+          "minRows": 5000
         }
       }
     }
@@ -54,7 +54,7 @@
     {
       "name": "energy-mix",
       "path": "data/energy-mix.csv",
-      "title": "Primary energy by fuel, by country and year",
+      "title": "Energy supply by fuel, by country and year",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
@@ -81,109 +81,109 @@
             "description": "Year."
           },
           {
-            "name": "primary_energy_twh",
+            "name": "total_energy_twh",
             "type": "number",
-            "description": "Primary energy consumption, terawatt hours (substitution method for non-fossil electricity)."
+            "description": "Total energy supply, terawatt hours (electricity from nuclear, hydro, wind and solar counted at its output)."
           },
           {
             "name": "coal_twh",
             "type": "number",
-            "description": "Primary energy from coal, terawatt hours."
+            "description": "Energy supply from coal, terawatt hours."
           },
           {
             "name": "oil_twh",
             "type": "number",
-            "description": "Primary energy from oil, terawatt hours."
+            "description": "Energy supply from oil, terawatt hours."
           },
           {
             "name": "gas_twh",
             "type": "number",
-            "description": "Primary energy from natural gas, terawatt hours."
+            "description": "Energy supply from natural gas, terawatt hours."
           },
           {
             "name": "nuclear_twh",
             "type": "number",
-            "description": "Primary energy from nuclear, terawatt hours."
+            "description": "Energy supply from nuclear, terawatt hours."
           },
           {
             "name": "hydro_twh",
             "type": "number",
-            "description": "Primary energy from hydropower, terawatt hours."
+            "description": "Energy supply from hydropower, terawatt hours."
           },
           {
             "name": "wind_twh",
             "type": "number",
-            "description": "Primary energy from wind, terawatt hours."
+            "description": "Energy supply from wind, terawatt hours."
           },
           {
             "name": "solar_twh",
             "type": "number",
-            "description": "Primary energy from solar, terawatt hours."
+            "description": "Energy supply from solar, terawatt hours."
           },
           {
             "name": "biofuels_twh",
             "type": "number",
-            "description": "Primary energy from biofuels (liquid transport fuels), terawatt hours."
+            "description": "Energy supply from biofuels (liquid transport fuels), terawatt hours."
           },
           {
             "name": "other_renewables_twh",
             "type": "number",
-            "description": "Primary energy from other renewables (geothermal, biomass for power and others), terawatt hours."
+            "description": "Energy supply from other renewables (geothermal, biomass for power and others), terawatt hours."
           },
           {
             "name": "coal_share",
             "type": "number",
-            "description": "Share of primary energy from coal, percent."
+            "description": "Share of total energy supply from coal, percent."
           },
           {
             "name": "oil_share",
             "type": "number",
-            "description": "Share of primary energy from oil, percent."
+            "description": "Share of total energy supply from oil, percent."
           },
           {
             "name": "gas_share",
             "type": "number",
-            "description": "Share of primary energy from natural gas, percent."
+            "description": "Share of total energy supply from natural gas, percent."
           },
           {
             "name": "nuclear_share",
             "type": "number",
-            "description": "Share of primary energy from nuclear, percent."
+            "description": "Share of total energy supply from nuclear, percent."
           },
           {
             "name": "hydro_share",
             "type": "number",
-            "description": "Share of primary energy from hydropower, percent."
+            "description": "Share of total energy supply from hydropower, percent."
           },
           {
             "name": "wind_share",
             "type": "number",
-            "description": "Share of primary energy from wind, percent."
+            "description": "Share of total energy supply from wind, percent."
           },
           {
             "name": "solar_share",
             "type": "number",
-            "description": "Share of primary energy from solar, percent."
+            "description": "Share of total energy supply from solar, percent."
           },
           {
             "name": "biofuels_share",
             "type": "number",
-            "description": "Share of primary energy from biofuels (liquid transport fuels), percent."
+            "description": "Share of total energy supply from biofuels (liquid transport fuels), percent."
           },
           {
             "name": "other_renewables_share",
             "type": "number",
-            "description": "Share of primary energy from other renewables (geothermal, biomass for power and others), percent."
+            "description": "Share of total energy supply from other renewables (geothermal, biomass for power and others), percent."
           },
           {
             "name": "fossil_share",
             "type": "number",
-            "description": "Share of primary energy from coal, oil and gas, percent."
+            "description": "Share of total energy supply from coal, oil and gas, percent."
           },
           {
             "name": "low_carbon_share",
             "type": "number",
-            "description": "Share of primary energy from nuclear and renewables, percent."
+            "description": "Share of total energy supply from nuclear and renewables, percent."
           }
         ],
         "primaryKey": [
@@ -196,13 +196,14 @@
   "views": [
     {
       "name": "world",
-      "title": "Fossil fuels still supply four-fifths of the world's energy",
-      "description": "Share of world primary energy from oil, coal, gas and low-carbon sources (nuclear and renewables), percent, 1965 to 2024.",
+      "title": "Fossil fuels still supply 86% of the world's energy",
+      "description": "Share of world total energy supply from oil, coal, gas and low-carbon sources (nuclear and renewables), percent, 1965 to 2025.",
       "resourceName": "energy-mix",
       "specType": "plot",
       "spec": {
         "height": 340,
         "marginLeft": 40,
+        "marginRight": 80,
         "x": {
           "tickFormat": "d",
           "label": null
@@ -270,23 +271,23 @@
             "type": "text",
             "staticData": [
               {
-                "year": 2024,
+                "year": 2025.6,
                 "v": 33.5,
                 "t": "Oil"
               },
               {
-                "year": 2024,
-                "v": 28,
+                "year": 2025.6,
+                "v": 27.7,
                 "t": "Coal"
               },
               {
-                "year": 2024,
-                "v": 21.5,
+                "year": 2025.6,
+                "v": 24.6,
                 "t": "Gas"
               },
               {
-                "year": 2024,
-                "v": 16.5,
+                "year": 2025.6,
+                "v": 13.8,
                 "t": "Low-carbon"
               }
             ],
@@ -294,7 +295,7 @@
             "y": "v",
             "text": "t",
             "fontSize": 11,
-            "textAnchor": "end"
+            "textAnchor": "start"
           }
         ]
       }
