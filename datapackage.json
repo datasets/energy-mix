@@ -203,7 +203,7 @@
       "spec": {
         "height": 340,
         "marginLeft": 40,
-        "marginRight": 130,
+        "marginRight": 80,
         "x": {
           "tickFormat": "d",
           "label": null
@@ -284,11 +284,6 @@
                 "year": 2025.6,
                 "v": 24.6,
                 "t": "Gas"
-              },
-              {
-                "year": 2025.6,
-                "v": 13.8,
-                "t": "Low-carbon"
               }
             ],
             "x": "year",
@@ -296,6 +291,21 @@
             "text": "t",
             "fontSize": 11,
             "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "v": 16.3,
+                "t": "Low-carbon"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "t",
+            "fontSize": 11,
+            "textAnchor": "end"
           }
         ]
       }
