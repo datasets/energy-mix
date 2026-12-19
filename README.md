@@ -3,9 +3,9 @@ Where does the world's energy come from, and how fast is it changing? This datas
 ## What stands out
 
 - **Fossil fuels still supply 86% of the world's energy.** Coal, oil and gas supplied 86% of total energy supply in 2025, down from 97% in 1965, while the world used four times as much energy.
-- **Coal is back to its 2000 share.** It supplied 28% of world energy in 2025, after peaking at about 31% in 2011-12, and about the same as in 2000 (26%); it still supplies more than half of China's and India's energy.
+- **Coal is holding on.** It supplied 28% of world energy in 2025, down from 39% in 1965 but up from 26% in 2000, after climbing back to about 31% in 2011-13; it still supplies more than half of China's and India's energy.
 - **Wind and solar are growing from a small base.** Together they supplied about 3% of world energy in 2025; all low-carbon sources, including nuclear and hydro, about 14%.
-- **A few countries lead.** Low-carbon sources supply about 85% of Iceland's energy, more than 60% of Sweden's and more than half of Finland's, France's and Norway's.
+- **A few countries lead.** Low-carbon sources supply about 85% of Iceland's energy, more than 60% of Sweden's and more than half of Finland's, France's, Norway's and New Zealand's.
 
 ## Data
 
@@ -15,7 +15,7 @@ Countries are flagged `region: false`; regions, income groups and the historical
 
 ## Method and caveats
 
-Since its 2025 edition the Energy Institute measures total energy supply, counting electricity from nuclear, hydro, wind and solar at its output; earlier editions, and many older charts, used the "substitution method", which counts that electricity as the fossil fuel needed to generate it and so gives non-fossil sources larger shares (wind and solar more than twice as large). Shares here are not comparable with those older figures, nor with shares of electricity generation. The Energy Institute covers about 80 countries individually and groups the rest; only country-years with its breakdown by fuel are included. Traditional biomass such as wood and dung is not included, which understates energy use in many poorer countries.
+Since its 2025 edition the Energy Institute measures total energy supply, counting electricity from hydro, wind and solar at its output and nuclear by the heat its reactors produce; earlier editions, and many older charts, used the "substitution method", which counts hydro, wind and solar electricity as the fossil fuel needed to generate it and so gives them larger shares (wind and solar more than twice as large). Shares here are not comparable with those older figures, nor with shares of electricity generation. The Energy Institute covers about 80 countries individually and groups the rest; only country-years with its breakdown by fuel are included. Traditional biomass such as wood and dung is not included, which understates energy use in many poorer countries.
 
 ## Source and licence
 

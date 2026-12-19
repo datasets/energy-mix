@@ -83,7 +83,7 @@
           {
             "name": "total_energy_twh",
             "type": "number",
-            "description": "Total energy supply, terawatt hours (electricity from nuclear, hydro, wind and solar counted at its output)."
+            "description": "Total energy supply, terawatt hours (hydro, wind and solar electricity counted at its output; nuclear by reactor heat)."
           },
           {
             "name": "coal_twh",
@@ -214,7 +214,7 @@
             0,
             50
           ],
-          "label": "Share of primary energy (%)"
+          "label": "Share of total energy supply (%)"
         },
         "marks": [
           {
