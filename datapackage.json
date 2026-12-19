@@ -212,7 +212,7 @@
           "grid": true,
           "domain": [
             0,
-            50
+            55
           ],
           "label": "Share of total energy supply (%)"
         },
