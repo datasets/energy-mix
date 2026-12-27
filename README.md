@@ -1,4 +1,4 @@
-Where does the world's energy come from, and how fast is it changing? This dataset gives total energy supply by fuel (coal, oil, gas, nuclear, hydro, wind, solar, biofuels and other renewables), in terawatt hours and as shares of the total, for the world, about 80 countries and many regions every year since 1965, from the Energy Institute's Statistical Review of World Energy as published by Our World in Data.
+China burns more coal than the rest of the world put together. This dataset gives total energy supply by fuel (coal, oil, gas, nuclear, hydro, wind, solar, biofuels and other renewables), in terawatt hours and as shares of the total, for the world, about 80 countries and many regions every year since 1965, from the Energy Institute's Statistical Review of World Energy as published by Our World in Data.
 
 ## What stands out
 

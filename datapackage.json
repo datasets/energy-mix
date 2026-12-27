@@ -1,7 +1,7 @@
 {
   "name": "energy-mix",
   "title": "World Energy Mix by Country since 1965",
-  "description": "Fossil fuels still supplied 86% of the world's energy in 2025, down only from 97% in 1965, while the world used four times as much energy; wind and solar together supplied about 3%. Total energy supply by fuel (coal, oil, gas, nuclear, hydro, wind, solar, biofuels and other renewables), in terawatt hours and as shares, for about 80 countries and the world since 1965, from the Energy Institute's Statistical Review of World Energy via Our World in Data.",
+  "description": "China burns more coal than the rest of the world put together. Fossil fuels still supplied 86% of the world's energy in 2025, down only from 97% in 1965, while the world used four times as much energy; wind and solar together supplied about 3%. Total energy supply by fuel (coal, oil, gas, nuclear, hydro, wind, solar, biofuels and other renewables), in terawatt hours and as shares, for about 80 countries and the world since 1965, from the Energy Institute's Statistical Review of World Energy via Our World in Data.",
   "status": "monitored",
   "version": "2026.12.0",
   "keywords": [
